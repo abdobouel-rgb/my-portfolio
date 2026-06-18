@@ -1,0 +1,124 @@
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+  --color-primary: #2563eb;
+  --color-dark: #0f172a;
+  --color-gray: #64748b;
+  --color-light: #f8fafc;
+  --color-white: #ffffff;
+  --font-main: 'Segoe UI', system-ui, sans-serif;
+  --transition: all 0.3s ease;
+}
+body{
+    font-family: var(--font-main);
+    background-color: var(--color-light);
+    color: var(--color-dark);
+    line-height: 1,6;
+}
+a{
+    color: var(--color-primary);
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+header{
+    background-color: var(--color-white);
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+}
+#abouts{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+#abouts h1{
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 1rem;
+}
+#abouts p{
+    font-size: 1.25rem;
+    color: var(--color-gray);
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+button{
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    padding: o,875rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+button:hover{
+    background-color: #1d4ed8 ;
+    transform: translateY(-2px);
+}
+buton:active{
+    transform: translateY(0);
+}
+#projects,
+#contacts {
+  padding: 5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#projects h2,
+#contacts h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--color-dark);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.projects-card {
+  background-color: var(--color-white);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: var(--transition);
+}
+
+.projects-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.projects-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-dark);
+}
+
+.projects-card p {
+  color: var(--color-gray);
+  font-size: 0.95rem;
+}
